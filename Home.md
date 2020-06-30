@@ -76,7 +76,10 @@ make
 
 
 
-Notes:
+
+
+
+Notes
 
 * make -jN uses N cores, e.g. make -j4
 * to use Qt4 edit CMakeLists.txt and set USE_QT_V_5 to false, Qt5 is default
