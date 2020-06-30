@@ -70,7 +70,7 @@ mkdir build
 
 cd build
 
-cmake -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_SKIP_RPATH:BOOL=ON -DITK_DIR:STRING=/home/r/itk/build -DMDCM_DIR:STRING=/home/r/mdcm/build ../AlizaMS/alizams
+cmake -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:STRING=$HOME/itk/build -DMDCM_DIR:STRING=$HOME/mdcm/build ../AlizaMS/alizams
 
 make
 
