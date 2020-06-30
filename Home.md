@@ -1,11 +1,17 @@
 # Example how to build Aliza MS on Linux
 
 
-Requirements: git, cmake, C++ compiler (e.g. GCC), make, Qt, ITK, MDCM
-To use Qt4 edit CMakeLists.txt and set USE_QT_V_5 to false, Qt5 is default.
+Requirements
+* git
+* cmake
+* C++ compiler (e.g. GCC)
+* make
+* Qt
+* ITK
+* MDCM
 
 
-## ITK
+## Build ITK
 
 cd $HOME
 
@@ -24,7 +30,7 @@ cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release ../ITK
 make
 
 
-## MDCM
+## Build MDCM
 
 
 cd $HOME
@@ -50,7 +56,7 @@ If Qt is from distribution (look for development packages) nothing special shoul
 how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder and evtl. LD_LIBRARY_PATH to Qt's lib folder
 before running cmake for Aliza MS.
 
-## Aliza MS
+## Build Aliza MS
 
 cd $HOME
 
@@ -58,7 +64,7 @@ mkdir alizams
 
 cd alizams
 
-git clone hhttps://github.com/AlizaMedicalImaging/AlizaMS.git
+git clone https://github.com/AlizaMedicalImaging/AlizaMS.git
 
 mkdir build
 
@@ -70,10 +76,7 @@ make
 
 
 
+Notes:
 
-
-Note: it is also possible to use cmake GUI 'cmake-gui' (without arguments)
-
-Note: may be -DCMAKE_SKIP_RPATH:BOOL=ON option is required for distribution and might be better to skip for local build
-
-Note: 'make' accepts -j<threads> argument to build using several cores, e.g. 'make -j4'
+* make -jN uses N cores, e.g. make -j4
+* to use Qt4 edit CMakeLists.txt and set USE_QT_V_5 to false, Qt5 is default
