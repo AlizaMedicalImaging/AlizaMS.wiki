@@ -7,8 +7,6 @@ Requirements
 * C++ compiler (e.g. GCC)
 * make
 * Qt
-* ITK
-* MDCM
 
 
 ## Build ITK
