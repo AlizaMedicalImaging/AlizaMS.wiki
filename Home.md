@@ -68,7 +68,7 @@ mkdir build
 
 cd build
 
-cmake -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:STRING=$HOME/itk/build -DMDCM_DIR:STRING=$HOME/mdcm/build ../AlizaMS/alizams
+cmake -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:STRING=$HOME/itk/build -DMDCM_DIR:STRING=$HOME/mdcm/build ../AlizaMS
 
 make
 
