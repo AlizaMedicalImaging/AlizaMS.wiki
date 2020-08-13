@@ -27,27 +27,6 @@ cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release ../ITK
 
 make
 
-
-## Build MDCM
-
-
-cd $HOME
-
-mkdir mdcm
-
-cd mdcm
-
-git clone https://github.com/AlizaMedicalImaging/MDCM.git
-
-mkdir build
-
-cd build
-
-cmake -DCMAKE_BUILD_TYPE:STRING=Release ../MDCM
-
-make
-
-
 ## Qt5
 
 If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions
