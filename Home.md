@@ -1,5 +1,6 @@
 # Example how to build Aliza MS on Linux
 
+__Updated 12.8.2020__
 
 Requirements
 * git
