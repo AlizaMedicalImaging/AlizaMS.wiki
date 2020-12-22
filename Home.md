@@ -48,11 +48,12 @@ mkdir build
 
 cd build
 
-cmake -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:STRING=$HOME/itk/build  ../AlizaMS
+cmake -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:STRING=$HOME/itk/build -DMDCM_USE_SYSTEM_ZLIB:BOOL=ON ../AlizaMS
 
 make
 
-
+For master branch use starting at 12 Dec 2020
+cmake -DCMAKE_BUILD_TYPE:STRING=Release -DALIZA_QT_VERSION:STRING=5 -DITK_DIR:STRING=$HOME/itk/build -DMDCM_USE_SYSTEM_ZLIB:BOOL=ON ../AlizaMS
 
 
 
@@ -61,6 +62,6 @@ Notes
 -----
 
 * It is also possible to use system's ITK, install development package (a lot of dependencies), it will be detected by _cmake_ 
-* It seems to be better to use system's Zlib with newest Linux distributions (_-DMDCM_USE_SYSTEM_ZLIB:BOOL=ON_)
-* Qt5 is default, to use Qt4 set USE_QT_V_5 option to 'false' (_-DUSE_QT_V_5:BOOL=OFF_)
+* For Linux use system's Zlib, specially with newest Linux distributions (_-DMDCM_USE_SYSTEM_ZLIB:BOOL=ON_)
+* Qt5 is default, to use Qt4 set USE_QT_V_5 option to 'false' (_-DUSE_QT_V_5:BOOL=OFF_) or, starting at 22.12.2020 use _DALIZA_QT_VERSION:STRING=4
 * make -jN uses N cores, e.g. _make -j4_
