@@ -6,6 +6,12 @@ Requirements
 * C++ compiler (e.g. GCC)
 * make
 
+_For Linux system's Zlib is recommended and used in examples below, for both, ITK and AlizaMS build._
+
+
+## Qt
+
+_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder and evtl. LD_LIBRARY_PATH to Qt's lib folder before running cmake for Aliza MS._
 
 ## ITK
 
@@ -23,17 +29,11 @@ mkdir build
 
 cd build
 
-cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release ../ITK
+cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release -DITK_USE_SYSTEM_ZLIB ../ITK
 
 make
 
-## Qt
-
-_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder and evtl. LD_LIBRARY_PATH to Qt's lib folder before running cmake for Aliza MS._
-
 ## Build Aliza MS
-
-_For Linux system's Zlib is recommended, specially with newest Linux distributions._
 
 cd $HOME
 
