@@ -18,6 +18,8 @@ _Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development pack
 
 _Build ITK. Is is also possible to use distribution's ITK development packages (version 4.x.x or 5.x.x)._
 
+_E.g. make -jN (N = number or threads) e.g make -j4 can be used._
+
 cd $HOME
 
 mkdir itk
@@ -34,7 +36,11 @@ cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release -DITK_USE_SYSTE
 
 make
 
+_Note: make -jN (N = number or threads) e.g make -j4 can be used._
+
 ## Build Aliza MS
+
+_Set ALIZA_QT_VERSION to Qt major version - 4, 5 or 6_
 
 cd $HOME
 
@@ -51,3 +57,5 @@ cd build
 cmake -DCMAKE_BUILD_TYPE:STRING=Release -DALIZA_QT_VERSION:STRING=5 -DITK_DIR:STRING=$HOME/itk/build -DMDCM_USE_SYSTEM_ZLIB:BOOL=ON ../AlizaMS
 
 make
+
+_Note: make -jN (N = number or threads) e.g make -j4 can be used._
