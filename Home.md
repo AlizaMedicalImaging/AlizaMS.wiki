@@ -18,8 +18,6 @@ _Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development pack
 
 _Build ITK. Is is also possible to use distribution's ITK development packages (version 4.x.x or 5.x.x) and skip this step._
 
-_E.g. make -jN (N = number or threads) e.g make -j4 can be used._
-
 cd $HOME
 
 mkdir itk
