@@ -34,7 +34,7 @@ cmake -DBUILD_TESTING:BOOL=OFF -DCMAKE_BUILD_TYPE:STRING=Release -DITK_USE_SYSTE
 
 make
 
-_Note: make -jN (N = number or threads) e.g make -j4 can be used._
+_Note: make -jN (N = number or threads) e.g. make -j4 can be used._
 
 ## Build Aliza MS
 
@@ -56,4 +56,4 @@ cmake -DCMAKE_BUILD_TYPE:STRING=Release -DALIZA_QT_VERSION:STRING=5 -DITK_DIR:ST
 
 make
 
-_Note: make -jN (N = number or threads) e.g make -j4 can be used._
+_Note: make -jN (N = number or threads) e.g. make -j4 can be used._
