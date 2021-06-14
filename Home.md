@@ -56,4 +56,6 @@ cmake -DCMAKE_BUILD_TYPE:STRING=Release -DALIZA_QT_VERSION:STRING=5 -DITK_DIR:ST
 
 make
 
+_Note:_ Skip _-DITK_DIR:STRING=$HOME/itk/build_ if using distribution's ITK
+
 _Note: make -jN (N = number or threads) e.g. make -j4 can be used._
