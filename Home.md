@@ -50,6 +50,8 @@ cd alizams
 
 git clone https://github.com/AlizaMedicalImaging/AlizaMS.git
 
+(or download latest release and extract)
+
 mkdir build
 
 cd build
