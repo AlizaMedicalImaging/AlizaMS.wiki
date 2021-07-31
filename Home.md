@@ -26,6 +26,8 @@ cd itk
 
 git clone https://github.com/InsightSoftwareConsortium/ITK.git
 
+(or download a release and extract)
+
 mkdir build
 
 cd build
