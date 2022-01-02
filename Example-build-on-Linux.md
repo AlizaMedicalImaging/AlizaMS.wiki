@@ -25,6 +25,7 @@ mkdir itk
 cd itk
 
 git clone -b v5.2.1 https://github.com/InsightSoftwareConsortium/ITK
+
 (or download a release)
 
 mkdir build
