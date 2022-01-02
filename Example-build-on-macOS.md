@@ -1,3 +1,5 @@
+#WIP
+
 # Example how to build Aliza MS on macOS
 
 Requirements
