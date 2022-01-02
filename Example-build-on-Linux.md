@@ -1,5 +1,9 @@
 # Example how to build Aliza MS on Linux
 
+
+_Please note that the example is not applicable for distribution build. Linux distributions usually have policies to use system's shared libraries._
+
+
 Requirements
 * git
 * cmake
