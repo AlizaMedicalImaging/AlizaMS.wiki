@@ -24,9 +24,8 @@ mkdir itk
 
 cd itk
 
-git clone https://github.com/InsightSoftwareConsortium/ITK.git
-
-(or download a release and extract)
+git clone -b v5.2.1 https://github.com/InsightSoftwareConsortium/ITK
+(or download a release)
 
 mkdir build
 
@@ -60,6 +59,6 @@ cmake -DCMAKE_BUILD_TYPE:STRING=Release -DALIZA_QT_VERSION:STRING=5 -DITK_DIR:ST
 
 make
 
-_Note:_ Skip _-DITK_DIR:STRING=$HOME/itk/build_ if using distribution's ITK, ITK should be detected.
+_Note:_ _-DITK_DIR:STRING=$HOME/itk/build_ may be skipped, if using distribution's ITK, ITK could be detected.
 
 _Note: make -jN (N = number or threads) e.g. make -j4 can be used._
