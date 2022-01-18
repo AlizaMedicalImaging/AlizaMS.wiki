@@ -55,5 +55,5 @@ _Note: make -jN (N = number or threads) e.g. make -j4 can be used._
 
 Optionally run
 
-macdeploy AlizaMS.app
+macdeployqt AlizaMS.app
 
