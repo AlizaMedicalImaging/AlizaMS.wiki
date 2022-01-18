@@ -45,7 +45,7 @@ mkdir build
 
 cd build
 
-export PATH=<path to Qt6 bin folder>
+export PATH = path to Qt6 bin folder
 
 /Applications/CMake.app/Contents/bin/cmake -DALIZA_QT_VERSION:STRING=6 -DCMAKE_BUILD_TYPE:STRING=Release -DITK_DIR:PATH="/Users/your_user_name/itk/build" ../AlizaMS
 
