@@ -1,7 +1,7 @@
 # Example build Aliza MS on macOS (native)
 
 Requirements
-* XCode 12 or newer
+* Xcode 12 or newer
 * cmake
 
 
