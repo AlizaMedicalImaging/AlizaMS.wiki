@@ -1,4 +1,4 @@
-# Build Aliza MS on macOS (native)
+# Example build Aliza MS on macOS (native)
 
 Requirements
 * XCode 12 or newer
