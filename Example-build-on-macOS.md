@@ -7,7 +7,7 @@ Requirements
 
 ## Qt
 
-Qt6 (6.2 or newer) is recommended. Download and install (easy) or build.
+Qt6 (6.2 or newer) is recommended.
 
 ## ITK
 
