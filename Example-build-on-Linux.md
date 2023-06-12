@@ -16,7 +16,7 @@ _Package name on Debian systems is zlib1g-dev._
 
 ## Qt
 
-_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder before running cmake for Aliza MS._
+_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder with qmake before running cmake for Aliza MS._
 
 ## ITK
 
