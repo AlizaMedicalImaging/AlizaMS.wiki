@@ -11,7 +11,7 @@ Requirements
 * make (or other e.g. ninja)
 
 _For Linux system's Zlib is recommended and used in examples below, for both, ITK and AlizaMS build._
-_Package name on Debian systems is zlib1g-dev, on Fedora zlib-devel_
+_Package name on Debian systems is zlib1g-dev, on Fedora zlib-devel._
 
 
 ## Qt
