@@ -10,7 +10,7 @@ Requirements
 * C++ compiler (e.g. GCC)
 * make (or other e.g. ninja)
 
-_For Linux system's Zlib is recommended and used in examples below, for both, ITK and AlizaMS build._
+_For Linux system's Zlib is used in examples below, for both, ITK and AlizaMS build._
 _Package name on Debian systems is zlib1g-dev, on Fedora zlib-devel._
 
 
