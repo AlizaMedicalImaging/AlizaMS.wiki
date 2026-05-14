@@ -10,17 +10,17 @@ Requirements
 * C++ compiler (e.g. GCC)
 * make (or other e.g. ninja)
 
-_For Linux system's Zlib is used in examples below, for both, ITK and AlizaMS build._
+_For Linux system's Zlib is used in examples below, for both, ITK and AlizaMS build. This is not a strict requirement._
 _Package name on Debian systems is zlib1g-dev, on Fedora zlib-devel._
 
 
 ## Qt
 
-_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt set PATH to Qt's bin folder with qmake before running cmake for Aliza MS._
+_Qt 4, 5 or 6 can be used. If Qt is from distribution (look for development packages) nothing special should be done usually, otherwise check Qt web-sites for instructions how to install binary version or build Qt from source. If using custom Qt: set Qt environment, at least PATH to Qt's bin folder with qmake **before** running cmake for Aliza MS, run cmake from this terminal._
 
 ## ITK
 
-_Build ITK. Is is also possible to use distribution's ITK development packages (version 4.x.x or 5.x.x) and skip this step._
+_Build ITK. Is is also possible to use distribution's ITK development packages (version 4.x.x or 5.x.x) and skip this step. But it is recommended to build locally._
 
 cd $HOME
 
@@ -30,7 +30,7 @@ cd itk
 
 git clone -b v5.4.4 https://github.com/InsightSoftwareConsortium/ITK
 
-(or download a release, recommended is 5.4.4, set forget to disable "build testing" and "examples", it will take longer and take a lot of space)
+(or download a release, recommended is 5.4.4, set forget to disable "build testing", it will take longer and take a lot of space)
 
 mkdir build
 
@@ -44,7 +44,8 @@ _Note: make -jN (N = number or threads) e.g. make -j4 can be used._
 
 ## Build Aliza MS
 
-_Set ALIZA_QT_VERSION to Qt major version - 4, 5 or 6_
+_Required: set ALIZA_QT_VERSION to Qt major version - 4, 5 or 6._
+_There are more options, it is possible to use cmake-gui to look at the options, here is minimal example_
 
 cd $HOME
 
