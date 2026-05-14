@@ -1,7 +1,7 @@
 # Example how to build Aliza MS on Linux
 
 
-_Please note that the example is not applicable for distribution's package build . Linux distributions usually have policies to use system's shared libraries._
+_Please note that the example is not applicable for distribution's package build. Here ITK will be linked statically. Linux distributions usually have policies to use system's shared libraries. Build with ITK shared libraries will have very many dependencies._
 
 
 Requirements
@@ -28,9 +28,9 @@ mkdir itk
 
 cd itk
 
-git clone -b v5.3.0 https://github.com/InsightSoftwareConsortium/ITK
+git clone -b v5.4.4 https://github.com/InsightSoftwareConsortium/ITK
 
-(or download a release)
+(or download a release, recommended is 5.4.4, set forget to disable "build testing" and "examples", it will take longer and take a lot of space)
 
 mkdir build
 
@@ -54,7 +54,7 @@ cd alizams
 
 git clone https://github.com/AlizaMedicalImaging/AlizaMS.git
 
-(or download latest release and extract)
+(or download a release and extract)
 
 mkdir build
 
