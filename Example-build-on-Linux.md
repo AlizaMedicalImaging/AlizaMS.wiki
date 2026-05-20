@@ -30,7 +30,7 @@ cd itk
 
 git clone -b v5.4.4 https://github.com/InsightSoftwareConsortium/ITK
 
-(or download a release, recommended is 5.4.4, set forget to disable "build testing", it will take longer and take a lot of space)
+(or download a release, recommended is 5.4.4, don't forget to disable "build testing", it will take longer and take a lot of space)
 
 mkdir build
 
