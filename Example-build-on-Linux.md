@@ -1,7 +1,7 @@
 # Example how to build Aliza MS on Linux
 
 
-_Please note that the example is not applicable for distribution's package build. Here ITK will be linked statically. Linux distributions usually have policies to use system's shared libraries. Build with ITK shared libraries will have very many dependencies._
+_Please note that the example is not applicable for distribution's package build. Here ITK will be linked statically. Linux distributions usually have policies to use system's shared libraries. Build with ITK shared libraries will have many dependencies._
 
 
 Requirements
